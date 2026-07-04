@@ -1,15 +1,4 @@
 
-// Store
-const overlay = document.getElementById('storeOverlay');
-function openStore(e) { if (e) e.preventDefault(); overlay.classList.add('active'); document.body.style.overflow = 'hidden'; }
-function closeStore() { overlay.classList.remove('active'); document.body.style.overflow = ''; }
-document.getElementById('storeNavBtn').addEventListener('click', openStore);
-document.getElementById('storeMobileBtn').addEventListener('click', openStore);
-document.getElementById('heroCta').addEventListener('click', openStore);
-document.getElementById('storeClose').addEventListener('click', closeStore);
-overlay.addEventListener('click', function (e) { if (e.target === overlay) closeStore(); });
-document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay.classList.contains('active')) closeStore(); });
-
 // Hamburger
 const hamburger = document.getElementById('hamburger'), mobileMenu = document.getElementById('mobileMenu');
 hamburger.addEventListener('click', function () { hamburger.classList.toggle('open'); mobileMenu.classList.toggle('open'); });
