@@ -9,5 +9,9 @@
 !/*.js
 !/*.css
 
+# Whitelist: SEO files
+!/sitemap.xml
+!/robots.txt
+
 # Whitelist: images used by the site
 !/images/
