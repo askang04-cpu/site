@@ -223,6 +223,18 @@ section {
   font-size:1rem; line-height:1.75; color:rgba(26,24,21,0.68);
   min-height:2rem; margin-bottom:2rem;
 }
+.product-description p { margin:0 0 1.1rem; }
+.product-description p:last-child { margin-bottom:0; }
+.product-description h3 {
+  font-size:1rem; font-weight:700; color:var(--ink,#1a1815);
+  margin:1.6rem 0 0.7rem; text-transform:uppercase; letter-spacing:0.03em;
+}
+.product-description ul {
+  list-style:disc; margin:0 0 1.1rem; padding-left:1.4rem;
+}
+.product-description li { margin-bottom:0.4rem; }
+.product-description li:last-child { margin-bottom:0; }
+.product-description strong { color:var(--ink,#1a1815); font-weight:700; }
 .product-info .btn-primary { align-self:flex-start; }
 
 /* ── ABOUT ── */
